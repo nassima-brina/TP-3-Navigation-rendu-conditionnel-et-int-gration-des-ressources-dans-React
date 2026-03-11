@@ -1,70 +1,150 @@
-# Getting Started with Create React App
+ # TP 3 — Navigation, rendu conditionnel et intégration des ressources dans React
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## 📚 Cours
+Développement Front-End moderne avec React
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## Contexte
+#### Ce TP s'inscrit dans le cadre du cours Développement Front-End moderne avec React. Il constitue la troisième mise en pratique des concepts de React, en abordant la navigation entre pages, le rendu conditionnel et l'intégration de ressources multimédias.
+#### L'objectif est de mettre en place une navigation fluide avec React Router, d'afficher des éléments de manière conditionnelle, d'itérer sur des tableaux avec map(), et d'intégrer des images et des fichiers audio dans une application React.
 
-### `npm start`
+---
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Objectifs
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+#### - Mettre en place la navigation avec React Router
+#### - Utiliser le rendu conditionnel avec les opérateurs ternaires et logiques
+#### - Itérer sur des tableaux avec map()
+#### - Intégrer des images, des médias et des styles CSS
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Technologies utilisées
 
-### `npm run build`
+#### - React 18
+#### - JavaScript 
+#### - JSX
+#### - React Router DOM
+#### - CSS
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 📁 Structure du projet
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+<img width="1142" height="932" alt="image" src="https://github.com/user-attachments/assets/d4ed981e-bb19-4996-874a-3681e7ac95d2" />
 
-### `npm run eject`
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+---
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## Installation et lancement
+#### - Cloner le projet :
+git clone https://github.com/nassima-brina/TP-3-Navigation-rendu-conditionnel-et-int-gration-des-ressources-dans-React/tree/main
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+#### - Entrer dans le dossier :
+cd tp-navigation
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+#### - Installer les dépendances :
+npm install
 
-## Learn More
+#### - Installer React Router :
+npm install react-router-dom
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+#### - Lancer le serveur de développement :
+npm start
 
-To learn React, check out the [React documentation](https://reactjs.org/).
 
-### Code Splitting
+#### L'application s'ouvre sur : [http://localhost:3000](http://localhost:3000)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+---
 
-### Analyzing the Bundle Size
+## Composants créés
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+### Accueil.js
+Page d'accueil qui affiche le logo, le lecteur audio, la liste des tâches et la galerie d'images.
 
-### Making a Progressive Web App
+### Apropos.js
+Page simple affichant une description du site.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+### Contact.js
+Page de contact affichant un email et un numéro de téléphone.
 
-### Advanced Configuration
+### Connexion.js
+Composant avec rendu conditionnel qui affiche "Connecté" ou "Déconnecté" selon l'état, avec un bouton pour basculer entre les deux états.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+### ListeTaches.js
+Composant qui affiche dynamiquement une liste de tâches avec map().
 
-### Deployment
+### ListeCourses.js
+Composant qui reçoit un tableau en props et l'affiche sous forme de liste avec map().
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+### Notifications.js
+Composant qui affiche un message uniquement si le nombre de notifications est supérieur à 0, en utilisant l'opérateur logique &&.
 
-### `npm run build` fails to minify
+### Logo.js
+Composant qui affiche le logo du site importé depuis src/.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+### LecteurAudio.js
+Composant qui intègre un lecteur audio natif avec un fichier audio.mp3 importé depuis src/.
+
+### Galerie.js
+Composant qui affiche trois images importées depuis src/ côte à côte.
+
+---
+
+## Aperçu de l'application
+
+<img width="1553" height="967" alt="image" src="https://github.com/user-attachments/assets/16a68fd8-703b-42ec-9b7a-79b587cfb3b7" />
+
+<img width="1532" height="963" alt="image" src="https://github.com/user-attachments/assets/859b62c8-9dae-430c-8a02-5b8f9464804a" />
+
+<img width="1567" height="955" alt="image" src="https://github.com/user-attachments/assets/f1e9ae2b-9faf-4890-937f-008e0cdad76c" />
+
+<img width="1553" height="937" alt="image" src="https://github.com/user-attachments/assets/02addac2-2f65-4cf8-bd1d-aeb94d1412bf" />
+
+#### L'application affiche :
+#### - Une barre de navigation avec 3 liens (Accueil, À propos, Contact)
+#### - Un composant de connexion avec rendu conditionnel
+#### - Un système de notifications dynamique
+#### - Une liste de courses
+#### - Une page d'accueil avec logo, lecteur audio, liste de tâches et galerie d'images
+#### - Une page À propos
+#### - Une page Contact avec coordonnées
+
+---
+
+## Conclusion
+
+#### Ce troisième TP m'a permis de comprendre et d'appliquer des notions essentielles de React :
+
+#### - La mise en place d'une navigation fluide entre pages avec React Router sans rechargement du navigateur
+#### - L'utilisation du rendu conditionnel avec les opérateurs ternaires ? :et logique &&
+#### - La génération de listes dynamiques avec map()**
+#### - L'intégration de ressources multimédias(images, audio) comme modules JavaScript
+#### - L'application de styles CSS pour structurer et embellir l'interface
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
